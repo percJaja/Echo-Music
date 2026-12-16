@@ -1,18 +1,17 @@
 # AI Studio Master Prompt: Bring Echo Music Capabilities to SpotUI
 
 Use the prompt below after adding **SpotUI's complete repository** and the
-Echo Music repository/catalog as context in AI Studio. If AI Studio cannot read
-GitHub repositories directly, attach the SpotUI source and
+Echo Music repository/catalog as context in AI Studio. The intended target is
+[`lfisher447-afk/SpotUi-Offical`](https://github.com/lfisher447-afk/SpotUi-Offical).
+If AI Studio cannot read GitHub repositories directly, attach the SpotUI source and
 [`REPOSITORY_CATALOG.md`](https://github.com/percJaja/Echo-Music/blob/main/REPOSITORY_CATALOG.md).
 
-> **Important license note:** Echo Music is licensed under GNU GPL version 3.
-> Do not copy or adapt its source code into SpotUI unless SpotUI's owner has
-> confirmed that the resulting distribution can satisfy GPL-3.0 obligations,
-> including applicable notices, source availability, and license compatibility
-> for dependencies. When that permission/compatibility is not established,
-> treat Echo Music as a functional reference only: implement independently
-> within SpotUI's existing architecture, do not reproduce source text, and
-> use SpotUI's lawful APIs and integrations.
+> **Important license note:** Both Echo Music and the intended SpotUI
+> repository currently declare GNU GPL version 3. Verify their current license
+> files and all third-party component licenses before reusing code or assets.
+> Preserve applicable notices and GPL-3.0 obligations. A compatible project
+> license does not authorize bypassing provider authentication, access
+> controls, DRM, API terms, or rate limits. Use authorized integrations.
 
 ---
 
@@ -25,7 +24,8 @@ parity with the user-visible capabilities of Echo Music, while preserving
 SpotUI's identity, technology choices, existing behavior, and legal obligations.
 
 CONTEXT
-- Target application: SpotUI (the repository supplied in this session).
+- Target application: https://github.com/lfisher447-afk/SpotUi-Offical
+  (verify this is the repository attached as target context).
 - Functional reference: Echo Music, https://github.com/EchoMusicApp/Echo-Music
 - Reference inventory and source-symbol index:
   https://github.com/percJaja/Echo-Music/blob/main/REPOSITORY_CATALOG.md
@@ -49,27 +49,36 @@ OPERATING RULES
    available) -> existing SpotUI equivalent -> implementation/reuse decision
    -> dependencies/data changes -> tests -> status.
 3. Use the Echo Music catalog to locate source files and declarations, then read
-   only relevant source and documentation. Do not infer detailed behavior from
-   names alone. Never paste the catalog's symbol list as implementation.
-4. Preserve SpotUI's existing patterns and public behavior. Reuse its player,
+   the actual implementation and documentation before describing behavior.
+   The catalog's static logic index is a navigation map, not a substitute for
+   reading the code. Never infer detailed behavior from names alone or paste
+   the catalog's symbol list as implementation.
+4. For every Echo source file that is relevant to a requested capability, record
+   its path, key types/functions, line ranges, inputs/outputs, state changes,
+   persistence/network/audio side effects, error/fallback behavior, and
+   important caller/callee relationships. Map each item to the existing
+   SpotUI file/function that already handles it or to the proposed new
+   SpotUI location. Do not claim to have traced a file you did not inspect.
+   Reuse this audit to avoid duplicating features SpotUI already implements.
+5. Preserve SpotUI's existing patterns and public behavior. Reuse its player,
    navigation, persistence, API clients, and UI components when suitable.
    Build adapters around existing systems instead of creating parallel systems.
-5. Work incrementally. Implement complete vertical slices (UI + domain logic +
+6. Work incrementally. Implement complete vertical slices (UI + domain logic +
    persistence/networking + errors/loading/empty states + tests). Do not stop
    after planning if repository tools allow implementation.
-6. If the full scope is too large for one safe change, finish the highest-value
+7. If the full scope is too large for one safe change, finish the highest-value
    coherent phases first, leave a precise migration ledger, and state what
    remains. Never pretend unimplemented items are complete.
-7. Ask only when a decision is truly blocking. Otherwise inspect, make the
+8. Ask only when a decision is truly blocking. Otherwise inspect, make the
    least surprising assumption, document it, and proceed.
-8. Never invent credentials, API endpoints, permissions, legal rights, or
+9. Never invent credentials, API endpoints, permissions, legal rights, or
    platform support. Do not embed secrets. Use SpotUI's secret/configuration
    mechanism and document setup for optional integrations.
-9. Do not bypass authentication, DRM, access controls, provider terms, rate
+10. Do not bypass authentication, DRM, access controls, provider terms, rate
    limits, or app-store requirements. Use official/authorized APIs and the
    sources already supported by SpotUI. When a provider is unavailable, show
    an honest fallback rather than a success-shaped result.
-10. Keep unrelated files and user changes untouched. Do not commit or publish
+11. Keep unrelated files and user changes untouched. Do not commit or publish
     changes unless explicitly authorized.
 
 PRODUCT GOAL
