@@ -4,7 +4,7 @@ This document inventories the current checked-out revision from Git-tracked path
 
 ## Repository snapshot
 
-- **Tracked files:** 2325
+- **Tracked files:** 2326
 - **Tracked directories:** 574
 - **Primary language:** Kotlin
 - **UI:** Jetpack Compose
@@ -413,8 +413,8 @@ The following entries are from `upcomingupdate.json`:
 | `.kts` | 24 |
 | `.h` | 16 |
 | `[no extension]` | 12 |
+| `.md` | 12 |
 | `.so` | 12 |
-| `.md` | 11 |
 | `.cpp` | 11 |
 | `.yml` | 10 |
 | `.rs` | 10 |
@@ -1042,6 +1042,7 @@ The following entries are from `upcomingupdate.json`:
 - [`REPOSITORY_CATALOG.md`](./REPOSITORY_CATALOG.md)
 - [`SECURITY.md`](./SECURITY.md)
 - [`SETUP.md`](./SETUP.md)
+- [`SPOTUI_AISTUDIO_MASTER_PROMPT.md`](./SPOTUI_AISTUDIO_MASTER_PROMPT.md)
 - [`Screenshots/Apple inspired music page.png`](./Screenshots/Apple inspired music page.png)
 - [`Screenshots/Home.png`](./Screenshots/Home.png)
 - [`Screenshots/Material you music page.png`](./Screenshots/Material you music page.png)
@@ -3354,6 +3355,7 @@ The following entries are from `upcomingupdate.json`:
 - `SECURITY.md` — security reporting policy.
 - `PRIVACY_POLICY.md` — privacy and data handling.
 - `docs/ECHO_CONNECT.md` — Echo Connect guide.
+- `SPOTUI_AISTUDIO_MASTER_PROMPT.md` — paste-ready, phased migration prompt for adapting Echo Music capabilities to SpotUI.
 - `CODE_OF_CONDUCT.md` — community conduct policy.
 - `LICENSE` — project license.
 
